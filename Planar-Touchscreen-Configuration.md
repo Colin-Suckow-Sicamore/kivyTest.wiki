@@ -1,5 +1,5 @@
 ### Problems
-* Touch events are relative to the monitor's dimensions, not the windows. Not a problem if the window is fullscreen, but still not ideal.
+* Touch events are relative to the monitor's dimensions, not the windows'. Not a problem if the window is fullscreen, but still not ideal.
 
 ### Kivy Config
 Add line under [input] section in ~/.kivy/config.ini. Might have to change event1.
