@@ -4,6 +4,6 @@ Add line under [input] section in ~/.kivy/config.ini. Might have to change event
 `weida = mtdev,/dev/input/event1`
 
 ### Display config
-Add line to /boot/cmdline.txt
+Add line to /boot/cmdline.txt and restart.
 
 `usbhid.mousepoll=0`
