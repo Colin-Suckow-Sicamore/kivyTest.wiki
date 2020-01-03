@@ -5,9 +5,16 @@
 
 Lets kivy see touch events from the display.
 
-Add line under [input] section in ~/.kivy/config.ini. Might have to change event1.
+Add line under [input] section in ~/.kivy/config.ini. 
 
 `weida = mtdev,/dev/input/event1`
+
+If that does not work your monitor may be on a different event stream. List the connected devices using
+
+`cat /proc/bus/input/devices`
+
+and replace /dev/input/event1 with the relevent event.
+
 
 ### Display config
 
